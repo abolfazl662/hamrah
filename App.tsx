@@ -81,7 +81,7 @@ const App: React.FC = () => {
         <header className="mb-16 text-right">
           <h2 className="text-4xl font-black mb-4 orbitron uppercase tracking-tighter">Hamrah Config</h2>
           <p className="text-cyan-400 max-w-2xl text-2xl font-black leading-relaxed">
-            اینترنت یا برای همه آزاد است یا برای هیچکس.
+            اینترنت یا برای همه آزاد است یا برای .
           </p>
         </header>
 
